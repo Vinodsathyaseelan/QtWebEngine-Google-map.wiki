@@ -1,1 +1,1 @@
-© 2025 <OWNER>. Licensed under MIT unless noted otherwise. | Found a typo? Edit this page!
+© 2025 RDK Management, LLC (and contributors). Firebolt® is a registered mark of its owner.

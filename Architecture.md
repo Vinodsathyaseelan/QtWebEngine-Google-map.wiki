@@ -1,36 +1,42 @@
 # Architecture
 
-A birds-eye view of how things fit together.
+Ripple sits between Firebolt apps and platform providers, translating API calls and enforcing capabilities and grants.
 
 ```mermaid
-flowchart TD
-  A[Client / App] -->|HTTP/WS/gRPC| B[Gateway]
-  B --> C[Service 1]
-  B --> D[Service 2]
-  C --> E[(DB)]
-  D --> E
+flowchart LR
+  subgraph Apps
+    A1[Firebolt App 1]
+    A2[Firebolt App 2]
+  end
+
+  A1 -- JSON-RPC/WS --> G[ Ripple (Gateway) ]
+  A2 -- JSON-RPC/WS --> G
+
+  subgraph Brokers
+    B1[Thunder]
+    B2[WebSocket]
+    B3[HTTP]
+  end
+
+  G <--> B1
+  G <--> B2
+  G <--> B3
+
+  subgraph Providers
+    P1[Thunder Plugins]
+    P2[Internal WS Services]
+    P3[Backend HTTP APIs]
+  end
+
+  B1 <--> P1
+  B2 <--> P2
+  B3 <--> P3
 ```
 
-## Key components
-- **Gateway:** <what it does>
-- **Service 1:** <role, main APIs>
-- **Service 2:** <role, main APIs>
-- **Storage:** <DB type, schema highlights>
+## Runtime pieces
+- **Gateway Main**: starts services, loads extensions
+- **Extensions**: device/operator logic implementing **contracts**
+- **IEC**: inter‑extension comms via typed requests/events
+- **Manifests**: bootstrap configs (device, app library, extension list)
 
-## Data flows
-```mermaid
-sequenceDiagram
-  participant User
-  participant CLI
-  participant API
-  User->>CLI: run command
-  CLI->>API: POST /jobs
-  API-->>CLI: 202 Accepted + job_id
-  CLI->>API: GET /jobs/:id
-  API-->>CLI: 200 {status: done}
-```
-
-## Design decisions & tradeoffs
-- <Decision A> — Why it was chosen; rejected alternatives
-- <Decision B> — Performance vs. simplicity
-- <Security> — Threat model, secrets handling
+See also: [[SDK & Contracts]], [[Manifests]], [[Brokers & Rules (jq)]].

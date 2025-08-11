@@ -1,12 +1,13 @@
 # Troubleshooting
 
-## Installation issues
-- **Symptom:** `command not found`  
-  **Fix:** Ensure `$PATH` contains install location; re-open terminal.
+- **Can't connect over WebSocket**  
+  Check device ↔ host reachability and ports in the device manifest.
 
-## Runtime
-- **Symptom:** Timeouts  
-  **Fix:** Increase `api.timeout_secs` in [[Configuration]].
+- **Extensions not loading**  
+  Verify `default_path` and `default_extension` in the extension manifest; confirm the binaries exist under your `target/` dir.
 
-## Logging
-Set `--log-level debug` and attach logs to your issue.
+- **App won't launch**  
+  Ensure `__firebolt_endpoint` is present in the app's `start_page` URL and the app_id/session match.
+
+- **Permission denied**  
+  Confirm the extension's `uses` includes the contract being called.

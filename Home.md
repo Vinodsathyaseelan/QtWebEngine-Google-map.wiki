@@ -1,52 +1,33 @@
-# <PROJECT_NAME>
+# Ripple (Firebolt Gateway)
 
-> <ONE-LINER: What your project does>
+> **Open‑source, Rust‑based application gateway for RDK video devices** — discover, launch, and manage apps via the Firebolt API, with a modular extension model.
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-informational)](#) [![Stars](https://img.shields.io/github/stars/<OWNER>/<REPO>?style=social)](#)
-
-Welcome to the **<PROJECT_NAME>** wiki! This space is for user guides, developer docs, architecture notes, and FAQs.
+**Repo:** https://github.com/rdkcentral/Ripple  
+**Docs (RDK Wiki):** https://wiki.rdkcentral.com/display/RDK/Ripple
 
 ---
 
 ## Quick links
-- **Getting Started** → [[Getting Started]]  
-- **Configuration** → [[Configuration]]  
-- **CLI / API** → [[CLI]] • [[API]]  
-- **Architecture** → [[Architecture]]  
-- **Examples** → [[Examples]]  
-- **Roadmap** → [[Roadmap]]  
-- **Contributing** → [[Contributing]]  
-- **Troubleshooting & FAQ** → [[Troubleshooting]] • [[FAQ]]
+- **Start here** → [[Getting Started]] · [[Developer Setup]]  
+- **Architecture** → [[Architecture]] · [[SDK & Contracts]] · [[Manifests]] · [[Brokers & Rules (jq)]]  
+- **Operate** → [[Debugging]] · [[Troubleshooting]] · [[FAQ]]  
+- **Project** → [[Release Notes]] · [[Roadmap]] · [[Contributing]]
 
 ---
 
-## Overview
-- **Goal:** <What problem do you solve?>  
-- **Audience:** <Who is this for?>  
-- **Status:** <alpha/beta/stable> (as of 2025-08-11)  
-- **Maintainers:** <@you and team>  
+## What is Ripple?
+Ripple is the Firebolt® gateway for RDK‑V. It’s written in Rust, loads dynamic extensions, and exposes a standardized API layer to apps. The gateway routes requests to providers (Thunder plugins, HTTP/WS services) through pluggable **brokers**.
 
-### Highlights
-- ✅ <Key capability 1>
-- ⚡ <Key capability 2>
-- 🔒 <Security/Privacy angle if any>
-- 🧩 <Extensibility: plugins/integrations>
+**Highlights**
+- ✅ **Rust, no runtime**: small footprint, memory‑safe
+- 🧩 **Extensible**: load device/operator‑specific extensions
+- 🔌 **Brokers**: Thunder (default), WebSocket, HTTP
+- ⚙️ **Config‑driven**: device/app/extension manifests
+- 🔒 **Capabilities & grants**: privacy‑aware API surface
 
-> Tip: keep the wiki high-level and task-oriented. Move deep internals to dedicated pages.
+> Tagline: _“let’s ripple better”_
 
 ---
 
-## Screenshots / Demos
-Add visuals here. Save files under `images/` in this wiki repo.
-
-```
-images/
-  demo-home.png
-  flow.png
-```
-
----
-
-## Release notes
-See [[Release Notes]].
-
+## Screenshots / Diagrams
+See [[Architecture]] for Mermaid diagrams. Add device‑specific images in `images/`.

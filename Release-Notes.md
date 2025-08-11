@@ -1,3 +1,6 @@
 # Release Notes
 
-- 2025-08-11 — <v0.1.0> Initial public docs
+See GitHub Releases for tagged builds and notes:  
+https://github.com/rdkcentral/Ripple/releases
+
+_Last checked: 2025-08-11_

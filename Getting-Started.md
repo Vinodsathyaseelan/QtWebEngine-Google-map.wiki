@@ -1,39 +1,44 @@
 # Getting Started
 
+This page shows a minimal local setup to get Ripple running against a device on your network.
+
 ## Prerequisites
-- <Language/Runtime> (e.g., Node.js 20, Rust 1.79, Python 3.12)
-- <OS support> (macOS, Linux, Windows)
-- <Optional: Docker, GPU, etc.>
+- Rust toolchain (stable)
+- (Optional) VS Code + Rust Analyzer
+- Networked RDK device reachable from your machine
 
-## Install
-### Option A: Package manager
+## Clone and init
 ```bash
-# example
-brew install <formula>
-# or
-pip install <package>
-# or
-cargo install <crate>
+git clone https://github.com/rdkcentral/Ripple.git
+cd Ripple
+git submodule update --init --recursive
 ```
 
-### Option B: From source
+## First‑time bootstrap
 ```bash
-git clone https://github.com/<OWNER>/<REPO>.git
-cd <REPO>
-<build-steps>
+# Creates ~/.ripple and seeds default manifests
+./ripple init
 ```
 
-## Quickstart
+## Manifests you’ll touch (quick peek)
+- **Device manifest**: device/platform, capabilities, settings, library reference
+- **Extension manifest**: where to find .so/.dll/.dylib extensions + which contracts they **fulfill**/**use**
+- **App library**: launch URLs and app metadata
+
+See [[Manifests]] for details and sample paths.
+
+## Common tweaks before running
+- In `~/.ripple/firebolt-extn-manifest.json` set:
+  - `default_path` → your Ripple build output (typically `target/debug/`)
+  - `default_extension` → `so` (Linux), `dylib` (macOS), `dll` (Windows)
+- In `~/.ripple/firebolt-device-manifest.json` ensure `library` points to your app library JSON.
+- In your app library, add `__firebolt_endpoint` to the `start_page` query so apps can connect back over WebSocket:
+  - `__firebolt_endpoint=ws%3A%2F%2F<RIPPLE_IP>%3A3473%3FappId%3D<app_id>%26session%3D<app_id>`
+
+## Run Ripple against a device
 ```bash
-# 60-second hello world
-<your-command> init project
-<your-command> run --example quick
+# Host must be reachable from the target and vice‑versa
+ripple run <DEVICE_IP>
 ```
 
-## Hello World example
-```bash
-# minimal usage
-<your-command> do-thing --input sample.json --output out/
-```
-
-> Next: learn the knobs in [[Configuration]] or jump into the [[CLI]].
+Next: [[Debugging]] (VS Code LLDB), or dive into [[Brokers & Rules (jq)]].

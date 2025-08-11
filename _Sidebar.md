@@ -1,20 +1,19 @@
 # 🧭 Navigation
 
 - [[Home]]
-- **Get Started**
+- **Start**
   - [[Getting Started]]
-  - [[Configuration]]
-- **Usage**
-  - [[CLI]]
-  - [[API]]
-  - [[Examples]]
-- **Project**
+  - [[Developer Setup]]
+- **Design**
   - [[Architecture]]
-  - [[Roadmap]]
-  - [[Release Notes]]
-- **Support**
+  - [[SDK & Contracts]]
+  - [[Manifests]]
+  - [[Brokers & Rules (jq)]]
+- **Operate**
+  - [[Debugging]]
   - [[Troubleshooting]]
   - [[FAQ]]
-- **Contribute**
+- **Project**
+  - [[Release Notes]]
+  - [[Roadmap]]
   - [[Contributing]]
-  - [[STYLE]]
