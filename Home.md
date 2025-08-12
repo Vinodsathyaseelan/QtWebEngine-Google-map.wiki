@@ -16,7 +16,7 @@
 ---
 
 ## What is Ripple?
-Ripple is the Firebolt® gateway for RDK‑V. It’s written in Rust, loads dynamic extensions, and exposes a standardized API layer to apps. The gateway routes requests to providers (Thunder plugins, HTTP/WS services) through pluggable **brokers**.
+Ripple is a modular Firebolt® gateway serve as the central access point for Firebolt Apps to use Firebolt APIs and Services. It’s written in Rust, accept handshake request with services, and exposes a standardized API layer to apps. Services are independently deployable, systemd-based components that provide specific Firebolt public or private API functionalities. The gateway routes requests to providers (Thunder plugins, HTTP/WS services) through pluggable **brokers**.
 
 **Highlights**
 - **Rust, no runtime**: small footprint, memory‑safe
