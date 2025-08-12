@@ -1,4 +1,4 @@
-# 🧭 Navigation
+# 🧭 Table of Contents
 
 - [[Home]]
 - **Start**
