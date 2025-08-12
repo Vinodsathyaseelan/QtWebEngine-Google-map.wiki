@@ -19,11 +19,11 @@
 Ripple is the Firebolt® gateway for RDK‑V. It’s written in Rust, loads dynamic extensions, and exposes a standardized API layer to apps. The gateway routes requests to providers (Thunder plugins, HTTP/WS services) through pluggable **brokers**.
 
 **Highlights**
-- ✅ **Rust, no runtime**: small footprint, memory‑safe
-- 🧩 **Extensible**: load device/operator‑specific extensions
-- 🔌 **Brokers**: Thunder (default), WebSocket, HTTP
-- ⚙️ **Config‑driven**: device/app/extension manifests
-- 🔒 **Capabilities & grants**: privacy‑aware API surface
+- **Rust, no runtime**: small footprint, memory‑safe
+- **Extensible**: load device/operator‑specific extensions
+- **Brokers**: Thunder (default), WebSocket, HTTP
+- **Config‑driven**: device/app/extension manifests
+- **Capabilities & grants**: privacy‑aware API surface
 
 > Tagline: _“let’s ripple better”_
 
