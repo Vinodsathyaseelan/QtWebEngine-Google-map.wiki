@@ -27,7 +27,9 @@ Ripple is a modular Firebolt® gateway designed to serve as the primary access p
 - Accept service registration requests from services
 - Dynamically route API calls to service layers using the Ripple Service Registry and Service Brokers (agents)
 
-These features are configurable at build time, allowing operators to enable or disable specific functionality based on their requirements Services are independently deployable, systemd-based components that provide specific Firebolt public or private API functionalities. The gateway routes requests to providers (Thunder plugins, HTTP/WS services) through pluggable **brokers**.
+These features are configurable at build time, allowing operators to enable or disable specific functionality based on their requirements.
+
+Services are independently deployable, systemd-based components that provide specific Firebolt public or private API functionalities. The gateway routes requests to providers (Thunder plugins, HTTP/WS services) through pluggable **brokers**.
 
 **Highlights**
 - **Rust, no runtime**: small footprint, memory‑safe
