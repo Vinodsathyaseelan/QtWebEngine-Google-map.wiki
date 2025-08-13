@@ -7,6 +7,8 @@ This page shows a minimal local setup to get Ripple running against a device on 
 - (Optional) VS Code + Rust Analyzer
 - Networked RDK device reachable from your machine
 
+For detailed system requirements and setup instructions, see the [README.md](https://github.com/rdkcentral/Ripple/blob/main/README.md) in the Ripple repository.
+
 ## Clone and init
 ```bash
 git clone https://github.com/rdkcentral/Ripple.git
