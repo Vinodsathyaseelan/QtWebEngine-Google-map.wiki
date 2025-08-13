@@ -6,7 +6,7 @@
   - [[Developer Setup]]
 - **Design**
   - [[Architecture]]
-  - [[SDK & Contracts]]
+  - [[Ripple SDK]]
   - [[Manifests]]
   - [[Brokers & Rules (jq)]]
 - **Operate**
