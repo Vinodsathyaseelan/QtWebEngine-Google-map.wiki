@@ -8,24 +8,25 @@
 ---
 
 ## Quick links
-- **Start here** → [[Getting Started]] · [[Developer Setup]]  
-- **Architecture** → [[Architecture]] · [[SDK & Contracts]] · [[Manifests]] · [[Brokers & Rules (jq)]]  
-- **Operate** → [[Debugging]] · [[Troubleshooting]] · [[FAQ]]  
-- **Project** → [[Release Notes]] · [[Roadmap]] · [[Contributing]]
+- **Start here**: [[Getting Started]] · [[Developer Setup]]  
+- **Architecture**: [[Architecture]] · [[SDK & Contracts]] · [[Manifests]] · [[Brokers & Rules (jq)]]  
+- **Operate**: [[Debugging]] · [[Troubleshooting]] · [[FAQ]]  
+- **Project**: [[Release Notes]] · [[Roadmap]] · [[Contributing]]
 
 ---
 
 ## What is Ripple?
 Ripple is a modular Firebolt® gateway designed to serve as the primary access point for Firebolt Apps to utilize Firebolt APIs and services. Built in Rust, it provides a consistent API layer for applications, and offers a range of additional features described below.
 
-### Core Responsibilities
+### Core Features
 - Accept and manage connections and sessions from Apps
 - Parse and validate all requests based on the openRPC schema
 - Verify app-level API permissions before forwarding requests
 - Facilitate service discovery, accept service registration, and manage the lifecycle of service layer connections
-- Perform handshaking with services
+- ~~Perform handshaking with services~~
 - Accept service registration requests from services
 - Dynamically route API calls to service layers using the Ripple Service Registry and Service Brokers (agents)
+- EndPoint Broker and Rule Engine to route calls to the particular providers
 
 These features are configurable at build time, allowing operators to enable or disable specific functionality based on their requirements.
 
